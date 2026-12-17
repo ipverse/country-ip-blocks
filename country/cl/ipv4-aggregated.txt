@@ -3,6 +3,7 @@
 # Delegation status: Allocated || Assigned
 # Export mode: Aggregated
 #
+2.152.77.0/24
 45.4.0.0/22
 45.4.168.0/22
 45.5.120.0/21

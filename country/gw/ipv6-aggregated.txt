@@ -3,5 +3,6 @@
 # Delegation status: Allocated || Assigned
 # Export mode: Aggregated
 #
+2001:43f8:1a50::/47
 2c0f:ec50::/32
 2c0f:f928::/32
