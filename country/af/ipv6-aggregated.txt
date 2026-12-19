@@ -3,6 +3,7 @@
 # Delegation status: Allocated || Assigned
 # Export mode: Aggregated
 #
+2001:df0:c20::/48
 2001:df0:d500::/48
 2001:df2:6380::/48
 2001:df2:7440::/48

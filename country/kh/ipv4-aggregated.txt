@@ -3,7 +3,8 @@
 # Delegation status: Allocated || Assigned
 # Export mode: Aggregated
 #
-5.28.32.0/21
+5.28.32.0/22
+5.28.38.0/23
 27.0.88.0/22
 27.96.84.0/22
 27.109.112.0/22
